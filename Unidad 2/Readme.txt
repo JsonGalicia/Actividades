@@ -1,0 +1,1 @@
+En este programa solicita la fecha de día y mes para que le pueda generar el signo zodiacal que corresponde a su fecha de nacimiento.

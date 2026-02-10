@@ -1,0 +1,1 @@
+Se utiliza la licencia MIT, por su simplicidad y flexibilidad ya que es muy permisiva, permite a otros usuarios modificar distribuir o vender el software comercialmente sin liberar los cambios, exigiendo solo la inclusión del aviso de derechos de autor original.

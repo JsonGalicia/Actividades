@@ -1,0 +1,1 @@
+En este proyecto se desarrollo un juego donde la computadora elige un número al azar y el usuario debe colocar un número si este es acertado o no le genera un mensaje con el resultado
